@@ -3,99 +3,161 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     x:Class="RadiumLauncher.Android.MainView">
 
-    <Grid Background="#080B10">
+    <Grid Background="#000000">
         <ScrollViewer VerticalScrollBarVisibility="Auto">
-            <StackPanel Margin="20" Spacing="22">
+            <StackPanel Margin="20" Spacing="24">
 
-                <Border Background="#111923"
-                        CornerRadius="14"
-                        Padding="14">
+                <!-- Header -->
+                <Border Background="#080808"
+                        BorderBrush="#2D2D2D"
+                        BorderThickness="0,0,0,1"
+                        Padding="10">
                     <StackPanel Orientation="Horizontal"
                                 Spacing="12">
-                        <TextBlock Text="RADIUM"
-                                   FontSize="22"
+                        <Image Source="avares://RadiumLauncher.Android/Assets/radium-icon.png"
+                               Width="32"
+                               Height="32"/>
+                        <TextBlock Text="Radium Launcher"
+                                   FontSize="19"
                                    FontWeight="Bold"
                                    Foreground="White"
                                    VerticalAlignment="Center"/>
-                        <TextBlock Text="LAUNCHER"
-                                   FontSize="12"
-                                   Foreground="#8CABB8"
+                        <TextBlock Text="ANDROID"
+                                   FontSize="10"
+                                   Foreground="#24D81E"
                                    VerticalAlignment="Center"/>
                     </StackPanel>
                 </Border>
 
+                <!-- Main logo -->
                 <StackPanel HorizontalAlignment="Center"
                             Spacing="12">
                     <Image Source="avares://RadiumLauncher.Android/Assets/radium-logo.png"
-                           Width="220"
-                           Height="130"
+                           Width="290"
+                           Height="145"
                            Stretch="Uniform"/>
 
-                    <TextBlock Text="RAD IUM LAUNCHER"
-                               FontSize="23"
+                    <TextBlock Text="RAD IUM"
+                               FontSize="26"
                                FontWeight="Bold"
-                               Foreground="White"
+                               Foreground="#24D81E"
                                HorizontalAlignment="Center"/>
-
-                    <TextBlock Text="Android Edition"
-                               FontSize="14"
-                               Foreground="#91A4B5"
+                    <TextBlock Text="LAUNCHER"
+                               FontSize="13"
+                               Foreground="#AAAAAA"
                                HorizontalAlignment="Center"/>
                 </StackPanel>
 
-                <Border Background="#111923"
-                        CornerRadius="16"
+                <!-- Launch panel -->
+                <Border Background="#101010"
+                        BorderBrush="#292929"
+                        BorderThickness="1"
+                        CornerRadius="10"
                         Padding="18">
-                    <StackPanel Spacing="14">
-                        <TextBlock Text="GAME STATUS"
+                    <StackPanel Spacing="15">
+                        <TextBlock Text="GAME LAUNCHER"
                                    FontSize="13"
                                    FontWeight="Bold"
-                                   Foreground="#91A4B5"/>
-
-                        <TextBlock Text="Android port in development"
-                                   FontSize="17"
-                                   Foreground="White"/>
+                                   Foreground="#24D81E"/>
 
                         <Button Content="PLAY"
-                                Background="#36B86B"
-                                Foreground="White"
-                                FontSize="18"
+                                Background="#24D81E"
+                                Foreground="Black"
+                                FontSize="23"
                                 FontWeight="Bold"
-                                Padding="12"/>
+                                HorizontalAlignment="Stretch"
+                                MinHeight="62"/>
 
-                        <Button Content="DOWNLOAD"
-                                Background="#2587D8"
-                                Foreground="White"
-                                FontSize="16"
-                                Padding="10"
-                                IsEnabled="False"/>
+                        <Grid ColumnDefinitions="*,*"
+                              ColumnSpacing="10">
+                            <Button Grid.Column="0"
+                                    Background="#202020"
+                                    BorderBrush="#24D81E"
+                                    BorderThickness="1"
+                                    Padding="12">
+                                <StackPanel Orientation="Horizontal"
+                                            HorizontalAlignment="Center"
+                                            Spacing="8">
+                                    <Image Source="avares://RadiumLauncher.Android/Assets/monitor-white.png"
+                                           Width="22"
+                                           Height="22"/>
+                                    <TextBlock Text="SCREEN"
+                                               Foreground="White"
+                                               VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
 
-                        <TextBlock Text="Game launching will require an Android-compatible game build."
-                                   Foreground="#91A4B5"
+                            <Button Grid.Column="1"
+                                    Background="#202020"
+                                    BorderBrush="#292929"
+                                    BorderThickness="1"
+                                    Padding="12">
+                                <StackPanel Orientation="Horizontal"
+                                            HorizontalAlignment="Center"
+                                            Spacing="8">
+                                    <Image Source="avares://RadiumLauncher.Android/Assets/vr-white.png"
+                                           Width="22"
+                                           Height="22"/>
+                                    <TextBlock Text="VR"
+                                               Foreground="White"
+                                               VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+                        </Grid>
+
+                        <TextBlock Text="Android port in development"
+                                   FontSize="12"
+                                   Foreground="#888888"
+                                   HorizontalAlignment="Center"
+                                   TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Status -->
+                <Border Background="#101010"
+                        BorderBrush="#292929"
+                        BorderThickness="1"
+                        CornerRadius="10"
+                        Padding="18">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="STATUS"
+                                   FontSize="13"
+                                   FontWeight="Bold"
+                                   Foreground="#24D81E"/>
+                        <TextBlock Text="Android Edition"
+                                   FontSize="18"
+                                   Foreground="White"/>
+                        <TextBlock Text="The launcher interface is being adapted for Android. Game launching and downloading are not connected yet."
+                                   FontSize="12"
+                                   Foreground="#AAAAAA"
+                                   TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Announcements -->
+                <Border Background="#101010"
+                        BorderBrush="#292929"
+                        BorderThickness="1"
+                        CornerRadius="10"
+                        Padding="18">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="ANNOUNCEMENTS"
+                                   FontSize="16"
+                                   FontWeight="Bold"
+                                   Foreground="#24D81E"/>
+                        <TextBlock Text="Welcome to Radium Launcher."
+                                   Foreground="White"
+                                   FontSize="14"/>
+                        <TextBlock Text="The Android edition is currently in development."
+                                   Foreground="#AAAAAA"
                                    FontSize="12"
                                    TextWrapping="Wrap"/>
                     </StackPanel>
                 </Border>
 
-                <Border Background="#111923"
-                        CornerRadius="16"
-                        Padding="18">
-                    <StackPanel Spacing="10">
-                        <TextBlock Text="ANNOUNCEMENTS"
-                                   FontSize="16"
-                                   FontWeight="Bold"
-                                   Foreground="White"/>
-                        <TextBlock Text="Welcome to Radium Launcher for Android."
-                                   Foreground="#B7C5D0"
-                                   TextWrapping="Wrap"/>
-                        <TextBlock Text="The Android edition is currently being developed."
-                                   Foreground="#B7C5D0"
-                                   TextWrapping="Wrap"/>
-                    </StackPanel>
-                </Border>
-
+                <!-- Footer -->
                 <TextBlock Text="RADIUM LAUNCHER • ANDROID"
-                           Foreground="#526575"
+                           Foreground="#555555"
                            FontSize="11"
                            HorizontalAlignment="Center"
                            Margin="0,8,0,12"/>
