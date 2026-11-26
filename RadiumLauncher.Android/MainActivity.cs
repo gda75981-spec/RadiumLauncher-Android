@@ -2,13 +2,14 @@ using Avalonia.Android;
 
 namespace RadiumLauncher.Android;
 
-[Activity(
+[global::Android.App.Activity(
     Label = "Radium Launcher",
     Theme = "@style/MyTheme.NoActionBar",
     MainLauncher = true,
-    ConfigurationChanges = Android.Content.PM.ConfigChanges.Orientation |
-                           Android.Content.PM.ConfigChanges.ScreenSize |
-                           Android.Content.PM.ConfigChanges.UiMode)]
+    ConfigurationChanges =
+        global::Android.Content.PM.ConfigChanges.Orientation |
+        global::Android.Content.PM.ConfigChanges.ScreenSize |
+        global::Android.Content.PM.ConfigChanges.UiMode)]
 public class MainActivity : AvaloniaMainActivity
 {
 }

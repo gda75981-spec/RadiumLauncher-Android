@@ -1,11 +1,10 @@
 using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
-using Avalonia.Markup.Xaml;
 using Avalonia.Themes.Fluent;
 
 namespace RadiumLauncher.Android;
 
-public class App : Application
+public class App : Avalonia.Application
 {
     public override void Initialize()
     {

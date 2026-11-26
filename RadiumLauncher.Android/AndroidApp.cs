@@ -1,13 +1,13 @@
-using Android.App;
-using Avalonia;
 using Avalonia.Android;
 
 namespace RadiumLauncher.Android;
 
-[Application]
+[global::Android.App.Application]
 public class AndroidApp : AvaloniaAndroidApplication<App>
 {
-    public AndroidApp(IntPtr javaReference, Android.Runtime.JniHandleOwnership transfer)
+    protected AndroidApp(
+        IntPtr javaReference,
+        global::Android.Runtime.JniHandleOwnership transfer)
         : base(javaReference, transfer)
     {
     }
