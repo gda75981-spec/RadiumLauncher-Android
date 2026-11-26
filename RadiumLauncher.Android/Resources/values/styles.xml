@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <resources>
     <style name="MyTheme.NoActionBar"
-           parent="@android:style/Theme.Material.Light.NoActionBar">
+           parent="@style/Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowActionBar">false</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:colorAccent">#36B86B</item>
