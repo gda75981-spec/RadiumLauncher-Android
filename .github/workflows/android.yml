@@ -1,0 +1,41 @@
+name: Build Radium Launcher Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'RadiumLauncher.Android/**'
+      - '.github/workflows/android.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install Android workload
+        run: dotnet workload install android
+
+      - name: Build APK
+        run: dotnet publish RadiumLauncher.Android/RadiumLauncher.Android.csproj -c Release -f net10.0-android -r android-arm64 -p:AndroidPackageFormats=apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: RadiumLauncher-Android
+          path: RadiumLauncher.Android/bin/Release/net10.0-android/**/*.apk
+          if-no-files-found: error
