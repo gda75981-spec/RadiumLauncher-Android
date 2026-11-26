@@ -23,7 +23,7 @@ public class GameActivity : Activity
 
 public class BasicRenderer : Java.Lang.Object, GLSurfaceView.IRenderer
 {
-    public void OnSurfaceCreated(IGL10? gl, EGLConfig? config)
+    public void OnSurfaceCreated(IGL10? gl, Javax.Microedition.Khronos.Egl.EGLConfig? config)
     {
         GLES20.GlClearColor(0.02f, 0.04f, 0.08f, 1.0f);
     }
