@@ -3,3 +3,8 @@
 .vs/
 *.user
 *.suo
+
+# Android port cleanup
+.idea/
+**/bin/
+**/obj/
